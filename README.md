@@ -14,7 +14,7 @@ Je recherche une **alternance data / back-end** pour l'année en cours (rythme 1
 - API Node.js / Express de 6 routes, avec requêtes paramétrées et transaction SQL pour l'encaissement
 - Moteur de réconciliation de caisse : montants attendus comparés aux encaissements
 
-Prototype réalisé en local. Le code n'est pas publié.
+Le code n'est pas publié.
 
 ## Compétences
 
@@ -28,13 +28,14 @@ Prototype réalisé en local. Le code n'est pas publié.
 | Projet | En bref | Cadre |
 |---|---|---|
 | [diplomAAtique](https://github.com/Keef404/diplomaatique) | Arrêtés préfectoraux transformés en JSON à partir d'Attrap. Responsable de l'extraction du sommaire et du numéro de dossier ; aussi le découpage des arrêtés, le lieu et le signataire | Équipe de 6 |
-| [ÉcoulEau](https://github.com/Keef404/ecouleau) | Suivi de l'écoulement des cours d'eau : API Hub'eau, base SQLite de 3 546 stations. Forte implication : note de cadrage, base de données, support de soutenance | Équipe de 6 |
-| [OcéanView](https://github.com/Keef404/oceanview) | Données océanographiques Copernicus : Flask, MySQL, cartes et graphiques. Mon rôle : la donnée, de la collecte à la visualisation | Équipe de 5 |
+| [ÉcoulEau](https://github.com/Keef404/ecouleau) | Suivi de l'écoulement des cours d'eau : API Hub'eau, base SQLite de 3 546 stations. Majeure partie du projet, dont la collecte, le tri, le nettoyage et la mise en forme des données | Équipe de 6 |
+| [OcéanView](https://github.com/Keef404/oceanview) | Données océanographiques Copernicus : Flask, MySQL, cartes et graphiques. Rôle important, sur la donnée de la collecte à la visualisation | Équipe de 5 |
+| [NexusCare](https://github.com/Keef404/nexuscare-etude-de-cas) | Plateforme de réunions médicales : forte contribution en équipe au back-end et à la base de données, à l'interface web, à la transcription et à l'IA, aux tests et à la documentation. Étude de cas sans code | Équipe |
 | [Cinémas de France](https://github.com/Keef404/cinemas-de-france) | Scraping, géocodage et carte interactive | Individuel |
-| [Réseau Vélib'](https://github.com/Keef404/velib-delaunay) | Données JSON, triangulation de Delaunay et carte de 1 471 stations | Équipe |
-| [LibéraSanté](https://github.com/Keef404/liberasante) | Données de santé libérale : base de données et prototype d'application web | Équipe de 5 |
+| [Réseau Vélib'](https://github.com/Keef404/velib-delaunay) | Données JSON, triangulation de Delaunay et carte de 1 471 stations. Rôle important | Équipe |
+| [LibéraSanté](https://github.com/Keef404/liberasante) | Données de santé libérale : base de données et prototype d'application web. Rôle important | Équipe de 5 |
 
-Autres travaux : [annuaire en Java](https://github.com/Keef404/annuaire-java), [liste de tâches Flask](https://github.com/Keef404/todo-flask), [tri à bulles en C et Python](https://github.com/Keef404/tri-a-bulles).
+Autres projets d'équipe, avec une contribution importante de ma part : [annuaire en Java](https://github.com/Keef404/annuaire-java), [liste de tâches Flask](https://github.com/Keef404/todo-flask), [tri à bulles en C et Python](https://github.com/Keef404/tri-a-bulles).
 
 ## Formation
 
